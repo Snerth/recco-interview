@@ -1,0 +1,6 @@
+.inventory-container {
+  padding: 10px;
+  background-color: #393939;
+  margin-left: calc(12% + 26px);
+  height: 100vh;
+}

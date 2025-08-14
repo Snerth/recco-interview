@@ -1,0 +1,38 @@
+.discovery-container {
+  padding: 10px;
+  background-color: #393939 !important;
+  margin-left: calc(12% + 26px);
+  margin-right: 330px;
+}
+
+.filters-container {
+ position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 330px;
+    background-color: #393939;
+    padding: 10px;
+    color: white;
+    display: flex
+;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.filters-heading {
+ background-color: #B5E60014;
+ padding: 16px
+}
+
+.discovery-table {
+
+  background-color: #393939;
+  color: white !important;
+}
+
+.table-head {
+  background-color:   #B5E60014;
+  color: white !important;
+
+
+}
